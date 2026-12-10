@@ -1,0 +1,19 @@
+name = "Example VPN"
+description = "Manual IKEv1 profile"
+gateway = "vpn.example.com"
+port = 500
+username = "your-username"
+preshared_key = "replace-with-psk"
+local_id = ""
+peer_id = ""
+phase1 = ["AES128|SHA1", "AES256|SHA256"]
+phase2 = ["AES128|SHA1", "AES256|SHA256"]
+dh_group = 14
+pfs = true
+pfs_group = 14
+ike_lifetime = 86400
+esp_lifetime = 43200
+dead_peer_detection = true
+routes = ["0.0.0.0/0"]
+# Optional rekey threshold in decimal KB:
+# esp_lifetime_kb = 5120

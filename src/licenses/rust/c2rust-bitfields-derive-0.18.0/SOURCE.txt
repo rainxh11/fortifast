@@ -1,0 +1,2 @@
+License text sources for c2rust-bitfields-derive 0.18.0
+https://raw.githubusercontent.com/immunant/c2rust/308da97f8ea6f76fc63d39e0fa84f0b28ee17622/LICENSE

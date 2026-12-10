@@ -1,0 +1,10 @@
+/src/.tools/
+/src/target/
+/src/dist/
+/src/config.toml
+/src/netcom_vpn_config.conf
+/src/.local/
+/src/releases/
+/src/analysis/
+/src/analysis/*.snapshot*
+/src/analysis/*-oracle.json

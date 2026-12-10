@@ -1,0 +1,122 @@
+[
+  {
+    "password": "pppppppp",
+    "plain": "",
+    "encoded": "EncX 0001020304050607ef4b2f82f519ae2611676f7c"
+  },
+  {
+    "password": "pppppppp",
+    "plain": "synthetic-psk",
+    "encoded": "EncX 0001020304050607ef4b7e038620eb4ef51b70b78119067ec7d63b58c5c19f7cf3"
+  },
+  {
+    "password": "pppppppp",
+    "plain": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "encoded": "EncX 0001020304050607ef4b6c1b8935e24ae01372fb900b0cea16a39cf0b6c20423f16504220595c0491d78909a900609a830c596a6276a3af83d"
+  },
+  {
+    "password": "pppppppp",
+    "plain": "caf\u00e9-vpn",
+    "encoded": "EncX 0001020304050607ef4b6e1b8e972a06f7027d97f19bd4c12d0f8a790b"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppp",
+    "plain": "",
+    "encoded": "EncX 000102030405060737f7713a3707fd19526c92b3"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppp",
+    "plain": "synthetic-psk",
+    "encoded": "EncX 000102030405060737f70606fce943697fc37da349edae6476c9520336a72ccbe1"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppp",
+    "plain": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "encoded": "EncX 000102030405060737f7141ef3fc4a6d6acb7fef58ffa4b6163d1c81be325fcd18a04330f3767ff86e334849884470dddf7f656e7c38545b48"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppp",
+    "plain": "caf\u00e9-vpn",
+    "encoded": "EncX 000102030405060737f7161ef45e82217dda702925bdcc65b9303fd4f3"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppp",
+    "plain": "",
+    "encoded": "EncX 000102030405060708090a0b31a369d5eeee4b03f7db3e44"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppp",
+    "plain": "synthetic-psk",
+    "encoded": "EncX 000102030405060708090a0b31a33c642235154d1262cd3a640de7bd9bdd6ae7a50eed2caf"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppp",
+    "plain": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "encoded": "EncX 000102030405060708090a0b31a32e7c2d201c49076acf76751fed622f651cd715148183e2df21133b709a5fe694fb85ebae6d9f37ab9e4e9b8360ea61"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppp",
+    "plain": "caf\u00e9-vpn",
+    "encoded": "EncX 000102030405060708090a0b31a32c7c2a82d405107bc02fd494f3069d0fbd8a06"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "",
+    "encoded": "EncX 000102030405060708090a0bbb490a4ed75a678002fd6059"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "synthetic-psk",
+    "encoded": "EncX 000102030405060708090a0bbb49fe8ddf143d099e9d09572909e1ef12eae201e159bc184f"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "encoded": "EncX 000102030405060708090a0bbb49ec95d001340d8b950b1b381beb9e2d7099a7f8ac1457b33a0a58b0227a3c08e5730d40b57e715ee989be28674e30cd"
+  },
+  {
+    "password": "ppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "caf\u00e9-vpn",
+    "encoded": "EncX 000102030405060708090a0bbb49ee95d7a3fc419c8404d9a6b34046ec11c57597"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f4f8ecf2e6d9251c581f7086c"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "synthetic-psk",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f4f8e0fb82c171ebe0990ca03ceb99603f0bfbf306daf0fc8f1"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f4f8e1da0230217ba1c98c84fdfab9cbb4b0ea3833ab7f3d5d139a6bc31a74c9302439896e129ec6819793e7a9b57a87584"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "caf\u00e9-vpn",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f4f8e1fa024a0dff60b89c70bcf8e0383cd99ef79ff"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f96de714b40b6ee6e71b591cb"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "synthetic-psk",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f96de562837f706688e67d09d9d58468e25547cd84238cb690f"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f96de443038e20f6c9b6fd2d18c4a4c8782a1ac59db811dabb6f94adb24e1b43e3529ea137d097b71177143478f47095ec1"
+  },
+  {
+    "password": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+    "plain": "caf\u00e9-vpn",
+    "encoded": "EncX 000102030405060708090a0b0c0d0e0f96de46303f40c7208c7eddb3869ad7cbf72509a4b7"
+  }
+]

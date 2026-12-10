@@ -1,0 +1,3 @@
+config_password = "your-export-password"
+vpn_password = "your-vpn-password"
+otp_uri = "otpauth://totp/Company:user?secret=YOUR_BASE32_SECRET&issuer=Company&algorithm=SHA1&digits=6&period=30"
